@@ -1,1 +1,0 @@
-Android es una plataforma para el desarrollo de aplicaciones mobiles. Los lenguajes soportados de forma oficial son Java, Kotlin y C++.
